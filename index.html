@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora JS</title>
+    <style>
+        body { font-family: Arial; text-align: center; padding-top: 50px; }
+        input, select, button { margin: 5px; padding: 5px 10px; font-size: 16px; }
+        button { cursor: pointer; }
+        #resultado { margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Calculadora Simples</h1>
+    <div id="calculadora">
+        <input type="number" id="num1" placeholder="Primeiro número">
+        <input type="number" id="num2" placeholder="Segundo número">
+        <select id="operacao">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <button id="calcular">Calcular</button>
+        <button id="reiniciar">Reiniciar</button>
+    </div>
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
